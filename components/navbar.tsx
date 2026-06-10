@@ -15,11 +15,11 @@ const Navbar = () => {
                 <Button asChild variant={path == "/profile" ? "secondary" : "outline"} size="lg">
                     <Link href="/profile">Profile</Link>
                 </Button>
-                {role === "ADMIN" && (
+                {role === "ADMIN" &&
                     <Button asChild variant={path == "/admin" ? "secondary" : "outline"} size="lg">
                         <Link href="/admin">Admin</Link>
                     </Button>
-                )}
+                }
                 <Button asChild variant={path == "/settings" ? "secondary" : "outline"} size="lg">
                     <Link href="/settings">Settings</Link>
                 </Button>

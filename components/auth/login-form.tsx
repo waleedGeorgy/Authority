@@ -63,7 +63,7 @@ const LoginForm = () => {
             <Form {...form}>
                 <form onSubmit={form.handleSubmit(handleLoginForm)} className="space-y-6">
                     <div className="space-y-4">
-                        {show2FA && (
+                        {show2FA ?
                             <FormField
                                 control={form.control}
                                 name="code"
@@ -77,8 +77,7 @@ const LoginForm = () => {
                                     </FormItem>
                                 )}
                             />
-                        )}
-                        {!show2FA &&
+                            :
                             <>
                                 <FormField
                                     control={form.control}

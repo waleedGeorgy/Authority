@@ -16,7 +16,7 @@ const NewPasswordForm = () => {
     const [error, setError] = useState<string | undefined>("");
     const [success, setSuccess] = useState<string | undefined>("");
 
-    const tokenId = useSearchParams().get('token') as string;
+    const tokenId = useSearchParams().get('token');
 
     const form = useForm<z.infer<typeof newPasswordSchema>>({
         resolver: zodResolver(newPasswordSchema),
@@ -28,7 +28,7 @@ const NewPasswordForm = () => {
     const handlePasswordResetForm = async (values: z.infer<typeof newPasswordSchema>) => {
         setError("");
         setSuccess("");
-        const result = await newPasswordAction(values, tokenId);
+        const result = await newPasswordAction(values, tokenId!);
         setError(result?.error);
         setSuccess(result?.success);
     }

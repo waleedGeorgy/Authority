@@ -22,11 +22,11 @@ const CardWrapper = ({ children, headerLabel, backButtonLabel, backButtonHref, s
             <CardContent>
                 {children}
             </CardContent>
-            {showSocial && (
+            {showSocial &&
                 <CardFooter>
                     <Social isSubmitting={isSubmitting} />
                 </CardFooter>
-            )}
+            }
             <CardFooter>
                 <BackButton
                     isSubmitting={isSubmitting}

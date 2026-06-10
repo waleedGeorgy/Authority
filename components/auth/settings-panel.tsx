@@ -125,7 +125,7 @@ const SettingsPanel = () => {
                                 </FormItem>
                             )}
                         />
-                        {!!sessionUser?.isOAuth === false && (
+                        {!!sessionUser?.isOAuth === false &&
                             <>
                                 <FormField
                                     control={form.control}
@@ -172,7 +172,7 @@ const SettingsPanel = () => {
                                 />
                                 <Separator />
                             </>
-                        )}
+                        }
                         <FormDescription className="text-right">
                             Miscellaneous
                         </FormDescription>
@@ -197,7 +197,7 @@ const SettingsPanel = () => {
                                 </FormItem>
                             )}
                         />
-                        {!!sessionUser?.isOAuth === false && (
+                        {!!sessionUser?.isOAuth === false && 
                             <FormField
                                 control={form.control}
                                 name="is2FAEnabled"
@@ -213,7 +213,7 @@ const SettingsPanel = () => {
                                     </FormItem>
                                 )}
                             />
-                        )}
+                        }
                     </div>
                     {error ? <FormError message={error} /> : <FormSuccess message={success} />}
                     <div className="flex flex-row items-center justify-center">
